@@ -1,0 +1,34 @@
+﻿# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# 环境与密钥
+.env
+.streamlit/secrets.toml
+
+# 运行日志
+*.log
+streamlit.log.err
+watchdog.log
+
+# 本地生成物（个人研究报告与图表）
+reports/
+
+# 本地临时文件与调试工具
+_dom_dump.html
+_*.png
+_*.jpg
+_*.html
+tools_ocr_clip.py
+tools_rename_url.py
+tools_prepare_bg.py
+tools_test_min.py
+tools_test_periods.py
+md2html.py
+test_dbg.py
+test_period_switch.py
+setup2.ps1
+setup_task.ps1
